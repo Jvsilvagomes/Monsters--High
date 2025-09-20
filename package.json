@@ -1,0 +1,23 @@
+{
+  "name": "monster-high",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
+  },
+  "keywords": [
+    "Senai",
+    "Backend",
+    "MonsterHigh"
+  ],
+  "author": "João Victor",
+  "license": "MIT",
+  "description": "Uma API da monsters-High e uma revisão do conteudo para avaliação",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
